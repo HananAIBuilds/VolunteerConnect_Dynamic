@@ -1,0 +1,2 @@
+function checkContactForm(){var name=document.getElementById('name').value.trim();var email=document.getElementById('email').value.trim();if(name.length<2){alert('Please enter your name.');return false;}var pattern=/^[^ ]+@[^ ]+\.[a-z]{2,}$/i;if(!pattern.test(email)){alert('Please enter a valid email address.');return false;}return true;}
+function confirmDelete(){return confirm('Are you sure you want to delete this record?');}
