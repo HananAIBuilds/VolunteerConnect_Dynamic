@@ -13,10 +13,6 @@ INSTALLATION
 6. Check config.php. Default XAMPP MySQL username is root and password is blank.
 7. Open http://localhost/VolunteerConnect_Dynamic/
 
-ADMIN LOGIN
-URL: http://localhost/VolunteerConnect_Dynamic/admin/login.php
-Email: admin@volunteerconnect.com
-Password: admin123
 
 FEATURES
 - Database-driven page content and navigation
